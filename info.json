@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "103b4ac16461ffb00897d589347d09dd6a09462a",
+    "author": "A Wokaty <jwokaty@users.noreply.github.com>",
+    "time": "2026-11-23T22:57:13Z",
+    "files": 1,
+    "merge": false,
+    "message": "bump x.y.z version to odd y following creation of RELEASE_3_24 branch\n"
+  },
+  "repo": "https://github.com/ropensci/RAMEN",
+  "pkg": "RAMEN",
+  "time": "2026-11-27T22:08:14Z"
+}
